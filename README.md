@@ -14,7 +14,7 @@
 <a href="https://www.linkedin.com/in/julianacristinapedroso/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:juliana.cristina@hotmail.com.br">
+<a href="mailto:juliana.cristina.pedroso@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
 </a>
 <img src="https://img.shields.io/badge/Open%20to%20Work-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to work"/>
