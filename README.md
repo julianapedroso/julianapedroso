@@ -55,7 +55,7 @@ const juliana: FrontEndDeveloper = {
     "Componentes de UX usados em escala por milhões de pessoas",
   ],
   brands: [
-    "TecMundo", "Voxel", "Minha Série",
+    "TecMundo", "Voxl", "Minha Série",
     "Mega Curioso", "Click Jogos", "Baixaki",
   ],
   funFact: "Acredito que performance também é design ⚡",
@@ -193,7 +193,7 @@ const contact = {
   <img height="38" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
-<a href="mailto:juliana.cristina@hotmail.com.br">
+<a href="mailto:juliana.cristina.pedroso@gmail.com">
   <img height="38" src="https://img.shields.io/badge/E--mail-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
 </a>
 &nbsp;
